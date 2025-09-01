@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "TPT Pulse",
+    "scheme": "tptpulse",
+    "slug": "classpulse",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./src/app/assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./src/app/assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "versionCode": 7,
+      "adaptiveIcon": {
+        "foregroundImage": "./src/app/assets/logo2.png", 
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.nandhini.krishnan.classpulse",
+      "permissions": [
+        "INTERNET",
+        "READ_PHONE_STATE",
+        "CALL_PHONE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_EXTERNAL_STORAGE",
+        "NOTIFICATIONS"
+      ],
+      "newArchEnabled": true
+    },
+    "web": {
+      "favicon": "./src/app/assets/favicon.png",
+      "blunder": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true,
+            "compileSdkVersion": 35,
+            "targetSdkVersion": 35,
+            "buildToolsVersion": "34.0.0"
+          }
+        }
+      ],
+      "expo-video"
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "faec1f91-e6eb-49d9-b05b-c7441ef2b732"
+      }
+    }
+  }
+}
